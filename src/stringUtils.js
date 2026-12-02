@@ -8,3 +8,6 @@ export function capitalize(text) {
 export function reverse(text) {
   return text.split("").reverse().join("");
 }
+export function shout(text) {
+  return text.toUpperCase() + "!";
+}
